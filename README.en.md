@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 243｜Blue Ballpoint on Lined Paper
+# XXD Panel 243｜Blue Ballpoint · Cross-Hatching · Lined Notebook
 
 **Draws your photo in blue ballpoint on lined notebook paper, with uneven hatching and the process left in.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Who didn't doodle in a lined notebook at school? This style draws straight onto the ruled lines with a blue ballpoint, stopping and starting, with a few casual notes in the margins.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A few strands flicking out"><br><strong>A few strands flicking out</strong><br>In the beach dog image, the body stays in the middle of the sheet, but a few blue lines flick out from the tail and cut across the ruled lines. Those few strokes pull sharply to the right, as if the sea breeze were still blowing and the dog were still running.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="A lighter touch at the shoulders"><br><strong>A lighter touch at the shoulders</strong><br>The lines feel tight or loose depending on how hard the pen presses. In the image of the person with a topknot, repeated strokes build the hair into deep blue. By the shoulders and shirt, the pressure eases, leaving only a few fine lines. The deep blue hair gives the portrait visual weight, while large areas of paper stay bare below, so the portrait has room to breathe.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Set the ruled paper as the fixed background first, with the lines running straight through the image. Then use blue ballpoint cross-hatching in the key areas. Stop suddenly at the edges and leave the construction lines and scratches visible. Together, the three steps give it the feel of a rough sketch.
+
+Copy this line:
+
+> Blue ballpoint on lined notebook paper, ruled lines running straight through the image; dense cross-hatching for light and shade in the key areas, abrupt stops at the edges, construction lines and open paper left visible, with a short handwritten note alongside.
+
+**When to use it:** Use it for photos with fur or strong light and dark contrast: long-haired pets, portraits with topknots, waterfalls, or desserts covered in sprinkles.
+
+**Formerly:** Blue Ballpoint on Lined Paper<br>**Keywords:** Blue ballpoint · Lined notebook · Dense and sparse hatching · Unfinished blank paper · Visible process · Private observation
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 243 prompt.
 
-- **What it looks like:** The subject is looked at again and drawn with nothing but an ordinary blue ballpoint pen on cheap lined notebook paper, the printed rules running straight through the drawing. Light and shade come only from hatching and cross-hatching that follow the form: some areas are worked very densely, while the area next to them stops abruptly, leaving a few searching lines, tentative marks and stray scratches. The subject may sit off-centre, touch the edge or fade out halfway, with large stretches of untouched paper. Any text is a few words, a place name or a quick mark scribbled with the same pen.
-- **Keywords:** Blue ballpoint · Lined notebook · Dense and sparse hatching · Unfinished blank paper · Visible process · Private observation
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

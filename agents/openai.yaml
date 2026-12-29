@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 243"
   short_description: "蓝圆珠笔·交叉排线·横线作业本：把照片画成一页蓝色圆珠笔横线笔记，排线有疏有密，过程留着"
-  default_prompt: "Use $xxd-panel-243 to turn my photo into Blue Ballpoint on Lined Paper artwork."
+  default_prompt: "Use $xxd-panel-243 to turn my photo into Blue Ballpoint artwork."

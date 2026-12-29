@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 243｜Blue Ballpoint on Lined Paper: redraws the key subject of a photo with one ordinary blue ballpoint pen on cheap lined notebook paper, the printed rules running straight through the drawing; tone is built only from hatching and cross-hatching that follows the form, some areas worked very densely while neighbouring areas stop abruptly at a few construction lines, with large untouched paper, off-centre or cropped placement and at most a few words scribbled in the same pen. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-243 or asks for a blue ballpoint, biro, lined-notebook sketchbook or travel-journal drawing from a photo.",
+  "skill_description": "XXD Panel 243｜Blue Ballpoint · Cross-Hatching · Lined Notebook: redraws the key subject of a photo with one ordinary blue ballpoint pen on cheap lined notebook paper, the printed rules running straight through the drawing; tone is built only from hatching and cross-hatching that follows the form, some areas worked very densely while neighbouring areas stop abruptly at a few construction lines, with large untouched paper, off-centre or cropped placement and at most a few words scribbled in the same pen. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-243 or asks for a blue ballpoint, biro, lined-notebook sketchbook or travel-journal drawing from a photo. Formerly Blue Ballpoint on Lined Paper.",
   "short_description": "蓝圆珠笔·交叉排线·横线作业本：把照片画成一页蓝色圆珠笔横线笔记，排线有疏有密，过程留着",
   "zh-CN": {
     "name": "蓝圆珠笔·交叉排线·横线作业本",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Blue Ballpoint on Lined Paper",
+    "name": "Blue Ballpoint · Cross-Hatching · Lined Notebook",
+    "old_name": "Blue Ballpoint on Lined Paper",
+    "open": "Who didn't doodle in a lined notebook at school? This style draws straight onto the ruled lines with a blue ballpoint, stopping and starting, with a few casual notes in the margins.",
+    "points": [
+      {
+        "title": "A few strands flicking out",
+        "text": "In the beach dog image, the body stays in the middle of the sheet, but a few blue lines flick out from the tail and cut across the ruled lines. Those few strokes pull sharply to the right, as if the sea breeze were still blowing and the dog were still running.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "A lighter touch at the shoulders",
+        "text": "The lines feel tight or loose depending on how hard the pen presses. In the image of the person with a topknot, repeated strokes build the hair into deep blue. By the shoulders and shirt, the pressure eases, leaving only a few fine lines. The deep blue hair gives the portrait visual weight, while large areas of paper stay bare below, so the portrait has room to breathe.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "Set the ruled paper as the fixed background first, with the lines running straight through the image. Then use blue ballpoint cross-hatching in the key areas. Stop suddenly at the edges and leave the construction lines and scratches visible. Together, the three steps give it the feel of a rough sketch.",
+    "trick_prompt": "Blue ballpoint on lined notebook paper, ruled lines running straight through the image; dense cross-hatching for light and shade in the key areas, abrupt stops at the edges, construction lines and open paper left visible, with a short handwritten note alongside.",
+    "when": "Use it for photos with fur or strong light and dark contrast: long-haired pets, portraits with topknots, waterfalls, or desserts covered in sprinkles.",
     "tagline": "Draws your photo in blue ballpoint on lined notebook paper, with uneven hatching and the process left in.",
     "look": "The subject is looked at again and drawn with nothing but an ordinary blue ballpoint pen on cheap lined notebook paper, the printed rules running straight through the drawing. Light and shade come only from hatching and cross-hatching that follow the form: some areas are worked very densely, while the area next to them stops abruptly, leaving a few searching lines, tentative marks and stray scratches. The subject may sit off-centre, touch the edge or fade out halfway, with large stretches of untouched paper. Any text is a few words, a place name or a quick mark scribbled with the same pen.",
     "traits": ["Blue ballpoint", "Lined notebook", "Dense and sparse hatching", "Unfinished blank paper", "Visible process", "Private observation"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "青ボールペンの罫線手稿",
-    "tagline": "写真を、青いボールペンで描いた罫線ノートの一ページにします。線の密度に差があり、描く過程も残ります。",
+    "name": "青いボールペン・クロスハッチング・横罫ノート",
+    "old_name": "青ボールペンの罫線手稿",
+    "open": "学生のころ、横罫ノートに落書きしたことはありませんか。青いボールペンで罫線の上にそのまま描き、描いては途中で手を止め、端にひと言ふた言を書き添えます。",
+    "points": [
+      {
+        "title": "輪郭から跳ねる数本の毛",
+        "text": "海辺の茶色い犬の絵では、体は紙の中央にとどまり、しっぽの先から青い線が数本跳ねて横罫を横切っています。右へ長く勢いよく引かれた毛の線に、海風がまだ吹いていて、犬も走り続けているようです。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "肩まで来たらそっと力を抜く",
+        "text": "線の強弱は、手の力加減で決まります。お団子ヘアの人の絵では、頭のてっぺんの髪を何度も重ねて濃い青にし、肩や服のあたりでは手を軽くして、まばらな細い線だけを残しています。上の濃い青が重みを受け止め、下には紙が大きく見えているので、人物全体が息苦しくならず、軽やかです。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "まず横罫の紙を背景に決め、横線を画面の中にそのまま通します。次に、見せたい部分を青いボールペンのクロスハッチングで描きます。端まで来たら急にペンを止め、構造線と描き跡を残します。この3段階で、下描きのような感じが出ます。",
+    "trick_prompt": "横罫ノートの紙に青いボールペンで描く。罫線は画面を横切り、絵を避けない。中心部分は密なクロスハッチングで明暗をつけ、端では急にペンを止めて構造線と余白を残す。そばに短い手書きの言葉を添える。",
+    "when": "写真に毛や明暗の差があるときに使います。長毛のペット、お団子ヘアの人、滝、またはカラフルなチョコスプレーをたっぷり散らしたデザートなどです。",
+    "tagline": "写真を青いボールペンで横罫ノートの1ページに描き、クロスハッチングに濃淡をつけて、描く途中の跡も残します。",
     "look": "写真の主役を改めて観察し、ふつうの青いボールペン一本だけで安い罫線ノートに描きます。罫線は絵の上をそのまま横切ります。明暗は形に沿ったハッチングとクロスハッチングだけで作り、ある部分はとても細かく描き込み、すぐ隣では急に筆を止めて、探り線や試し描き、偶然のひっかき跡だけを残します。主役は片側に寄せても、端に触れても、途中で消えてもかまいません。紙は大きく空けたままです。文字を入れるなら、同じペンで走り書きした数語や地名、小さな印です。",
-    "traits": ["青ボールペン", "罫線ノート", "疎密のハッチング", "描きかけの余白", "見える過程", "個人的な観察"],
+    "traits": ["青いボールペン", "横罫ノート", "密度に差のあるクロスハッチング", "描きかけの余白", "見える制作過程", "個人的な観察"],
     "good": [
       "構造と明暗がはっきりした一つの主役：椅子、人の横顔、古い家、止めてあるバイク",
       "旅先の場所や瞬間：駅のベンチ、カフェの片隅、交差点の街灯",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "파란 볼펜 줄노트 스케치",
-    "tagline": "사진을 파란 볼펜으로 그린 줄노트 한 페이지로 바꿉니다. 빗금은 촘촘하다 성글고, 그린 과정이 남습니다.",
+    "name": "파란 볼펜 · 크로스 해칭 · 줄 노트",
+    "old_name": "파란 볼펜 줄노트 스케치",
+    "open": "학교 다닐 때 줄 공책에 낙서 한 번쯤 해보지 않았나요? 파란 볼펜으로 줄 위에 바로 그리다가 중간중간 멈추고, 옆에는 짧은 말을 몇 줄 적어요.",
+    "points": [
+      {
+        "title": "윤곽 밖으로 뻗은 털 몇 가닥",
+        "text": "바닷가의 갈색 개가 나온 그림이에요. 몸은 종이 한가운데에 멈춰 있지만, 꼬리 끝의 파란 선 몇 가닥이 길게 뻗어 줄을 가로질러요. 이 잔털 선은 오른쪽으로 길고 빠르게 뻗어 있어 바닷바람이 아직 부는 듯하고, 개도 계속 달리는 듯해요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "어깨에서 힘을 뺀 선",
+        "text": "그림이 촘촘할지 느슨할지는 손의 힘 조절에 달려 있어요. 머리를 둥글게 틀어 올린 사람이 나온 그림에서는 정수리의 둥글게 묶은 머리를 거듭 덧그려 짙은 파랑으로 만들고, 양쪽 어깨와 옷 부분에 이르러서는 힘을 빼 성긴 가는 선만 남겼어요. 위쪽의 짙은 파랑이 무게감을 잡아 주고 아래쪽은 종이가 넓게 드러나서, 인물 전체가 숨을 쉬듯 답답하지 않아요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "먼저 줄 공책의 바탕을 고정하고, 가로줄이 그림을 가로지르도록 그대로 둬요. 핵심 부분만 파란 볼펜으로 촘촘하게 크로스 해칭을 넣어요. 가장자리에 오면 갑자기 멈춰 구조선과 긁힌 자국을 남겨요. 세 단계만 거치면 스케치 같은 느낌이 나요.",
+    "trick_prompt": "줄 공책 종이에 파란 볼펜으로 그리기, 가로줄이 그림을 가로지르도록 두기; 핵심 부분은 촘촘한 크로스 해칭으로 명암 표현, 가장자리에서 갑자기 멈춰 구조선과 여백 남기기, 옆에 짧은 손글씨 추가",
+    "when": "원본 사진에 털이 있거나 명암 대비가 있을 때 써요. 장모 반려동물, 당고머리 인물, 폭포, 또는 컬러 스프링클을 잔뜩 뿌린 디저트에 잘 맞아요.",
+    "tagline": "사진을 파란 볼펜으로 줄 노트 한 페이지에 옮겨 그리고, 크로스 해칭의 성긴 곳과 촘촘한 곳, 그리는 과정까지 남겨요.",
     "look": "사진 속 주인공을 다시 관찰해 평범한 파란 볼펜 한 자루로 싸구려 줄노트 위에 그립니다. 노트의 줄은 그림 위를 그대로 가로지릅니다. 명암은 형태를 따라가는 빗금과 교차 빗금으로만 만들고, 어떤 곳은 아주 촘촘하게 그리다가 바로 옆에서 갑자기 펜을 멈춰 더듬는 선, 시험 삼아 그은 선, 우연한 긁힘만 남깁니다. 주인공은 한쪽에 치우치거나 가장자리에 붙거나 중간에 사라져도 되고, 종이는 넓게 비워 둡니다. 글씨가 있다면 같은 펜으로 휘갈긴 몇 글자, 지명, 작은 표시입니다.",
-    "traits": ["파란 볼펜", "줄노트", "성글고 촘촘한 빗금", "미완성 여백", "보이는 과정", "개인적인 관찰"],
+    "traits": ["파란 볼펜", "줄 노트", "성기고 촘촘한 크로스 해칭", "미완성으로 남긴 여백", "드러나는 작업 과정", "사적인 관찰"],
     "good": [
       "구조와 명암이 분명한 주인공 하나: 의자, 사람의 옆얼굴, 오래된 집, 세워 둔 오토바이",
       "여행 중의 장소와 순간: 역 벤치, 카페 한구석, 길모퉁이 가로등",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "مخطوطة القلم الأزرق على الورق المسطّر",
-    "tagline": "يرسم صورتك صفحةً بقلم حبر جاف أزرق على ورق دفتر مسطّر، بتظليل كثيف ومتفرق ومراحل رسم ظاهرة.",
+    "name": "قلم جاف أزرق · تهشير متقاطع · دفتر مسطّر",
+    "old_name": "مخطوطة القلم الأزرق على الورق المسطّر",
+    "open": "من منّا لم يخربش على دفتر مسطّر أيام المدرسة؟ يرسم هذا الأسلوب مباشرة بقلم جاف أزرق فوق السطور، ويتوقف في منتصف الرسم، ثم يضيف على الجانب بضع عبارات عابرة.",
+    "points": [
+      {
+        "title": "خصلات قليلة تطير خارج محيط الشكل",
+        "text": "في رسم الكلب البني على الشاطئ، يستقر الجسد في وسط الورقة، لكن طرف الذيل تندفع منه بضعة خطوط زرقاء تعبر السطور مباشرة. تندفع هذه الخصلات نحو اليمين بخطوط طويلة وسريعة، كأن نسيم البحر ما زال يهبّ والكلب ما زال يركض.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "خفّة اليد عند الكتفين",
+        "text": "يتوقف إحكام الرسم أو خفته على ضغط اليد. في رسم الشخص ذي تسريحة الكعكة، تتراكم الخطوط على الشعر فوق الرأس حتى يصبح أزرق داكناً، ثم تخفّ اليد عند الكتفين والجذع، فلا يبقى إلا بضعة خطوط رفيعة ومتباعدة. يحتفظ الأزرق الداكن في الأعلى بالثقل، بينما تظل مساحة كبيرة من الورق مكشوفة في الأسفل، فيبدو البورتريه خفيفاً وغير مكتوم.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "اجعل ورق الدفتر المسطّر أساس الرسم أولاً، ودع السطور تعبره من دون أن تتوقف. ثم استخدم قلماً جافاً أزرق وتهشيراً متقاطعاً كثيفاً في الأجزاء الأساسية. وعند الحواف، أوقف القلم فجأة واترك خطوط البناء والخدوش ظاهرة. بهذه الخطوات الثلاث يظهر إحساس المسودة.",
+    "trick_prompt": "رسم بقلم جاف أزرق على ورق دفتر مسطّر، السطور تعبر الرسم ولا تفسح له المجال؛ تهشير متقاطع كثيف لإظهار الضوء والظل في الأجزاء الأساسية، توقف مفاجئ عند الحواف، مع ترك خطوط البناء ومساحات فارغة، وعبارات قصيرة مكتوبة بخط اليد على الجانب.",
+    "when": "استخدمه مع الصور التي فيها شعر أو تباين واضح بين الضوء والظل: حيوان أليف طويل الشعر، صورة شخص بتسريحة كعكة، شلال، أو حلوى مرشوشة بكثير من حبيبات السكر الملوّنة.",
+    "tagline": "يحوّل الصورة إلى صفحة من دفتر مسطّر، مرسومة بقلم جاف أزرق مع تهشير متفاوت الكثافة، ويُبقي أثر الرسم ظاهراً.",
     "look": "يُعاد النظر في العنصر الرئيس ويُرسم بقلم حبر جاف أزرق عادي فقط على ورق دفتر مسطّر رخيص، وتمرّ السطور المطبوعة عبر الرسم مباشرة. يأتي الضوء والظل من خطوط التظليل المتوازية والمتقاطعة التي تتبع الشكل وحدها: بعض المواضع مرسوم بكثافة شديدة، وما يجاورها يتوقف فجأة ولا يبقى منه إلا خطوط بحث وعلامات مترددة وخدوش عابرة. قد يقع العنصر بعيداً عن المركز أو يلامس الحافة أو يتلاشى في منتصفه، مع مساحات واسعة من الورق غير المرسوم. وإن وُجد نص فهو كلمات قليلة أو اسم مكان أو علامة سريعة بالقلم نفسه.",
-    "traits": ["قلم حبر جاف أزرق", "دفتر مسطّر", "تظليل كثيف ومتفرق", "ورق غير مكتمل", "مراحل رسم ظاهرة", "ملاحظة شخصية"],
+    "traits": ["قلم جاف أزرق", "دفتر مسطّر", "تهشير متفاوت الكثافة", "مساحات فارغة غير مكتملة", "آثار الرسم الظاهرة", "ملاحظة شخصية"],
     "good": [
       "عنصر واحد واضح البنية والضوء: كرسي، وجه من الجانب، بيت قديم، دراجة نارية متوقفة",
       "أماكن ولحظات من رحلة: مقعد في محطة، زاوية مقهى، مصباح شارع عند تقاطع",
